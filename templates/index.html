@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang = "ru">
+<head>
+    <meta charset = "UTF-8">
+    <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+    <title>С новым годом, мой лавер папус!!!</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div id="snow" aria-hidden="true"></div>
+
+    <main class = "card">
+        <p class="eyebrow">С любовью и теплом</p>
+        <h1>С Новым годом,<br>папа! 🎄</h1>
+        <p class="intro">Для самого лучшего папы - особенная открытка.</p>
+
+        <button id="greeting-button">Показать поздравление</button>
+
+        <section id="greeting" class="hidden">
+            <p>
+                Дорогой папа, поздравляю тебя с Новым годом!
+                Желаю тебе здоровья, радости и побольше счастливых моментов.
+                Спасибо за твою заботу и поддержку. Очень тебя люблю! ❤️
+            </p>
+        </section>
+
+        <p class="signature">Твой тостик ✨</p>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
